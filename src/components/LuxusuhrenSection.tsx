@@ -63,7 +63,7 @@ export default function LuxusuhrenSection() {
             {/* Glow removed as per request */}
             <div className="relative home-surface-dark rounded-3xl p-8 sm:p-12 shadow-2xl border border-[rgba(47,191,113,0.18)]">
               <div className="flex items-center justify-center mb-2">
-                <img src="/og-image.png" alt="GRÜNWALD GOLDHAUS" className="w-24 h-auto object-contain" />
+                <img src="/og-image.png" alt="GRÜNWALD GOLDANKAUF" className="w-24 h-auto object-contain" />
               </div>
               <h3 className="text-2xl font-bold text-center text-[#D4AF37] mb-8">
                 Ankauf führender Marken

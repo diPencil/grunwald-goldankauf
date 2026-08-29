@@ -42,7 +42,7 @@ export default function UeberUnsSection() {
               {/* صورة المتجر */}
               <img 
                 src="/store-image.jpg" 
-                alt="GRÜNWALD GOLDHAUS Store Interior" 
+                alt="GRÜNWALD GOLDANKAUF Store Interior" 
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   console.log('Image failed to load:', e.currentTarget.src);
@@ -75,10 +75,10 @@ export default function UeberUnsSection() {
 
           <div className="animate-slide-up">
             <h2 className="text-4xl sm:text-5xl font-bold text-[#0b0e0c] mb-6">
-              Über <span className="text-gradient-gold">GRÜNWALD GOLDHAUS</span>
+              Über <span className="text-gradient-gold">GRÜNWALD GOLDANKAUF</span>
             </h2>
             <p className="text-xl text-gray-600 leading-relaxed mb-8">
-              GRÜNWALD GOLDHAUS steht für Diskretion, Transparenz und Fachkompetenz. Unser erfahrenes
+              GRÜNWALD GOLDANKAUF steht für Diskretion, Transparenz und Fachkompetenz. Unser erfahrenes
               Team bietet faire Preise, persönliche Beratung und garantierte Echtheit bei jedem Ankauf.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">

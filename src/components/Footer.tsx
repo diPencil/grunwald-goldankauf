@@ -26,14 +26,24 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           <div>
             <div className="flex items-center h-10 mb-4">
-              <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDHAUS" className="h-full w-auto object-contain" />
+              <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDANKAUF" className="h-full w-auto object-contain" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
               Vertrauen. Transparenz. Erfahrung.
             </p>
-            <p className="text-gray-500 text-xs">
+            <p className="text-gray-500 text-xs mb-6">
               Ihr exklusiver Partner für den Ankauf von Gold, Diamanten, Schmuck & Luxusuhren seit über 10 Jahren.
             </p>
+            <div className="text-gray-400 text-sm space-y-4">
+              <div>
+                <strong className="text-white">Standort Grünwald:</strong><br />
+                Marktplatz 11, 82031 Grünwald
+              </div>
+              <div>
+                <strong className="text-white">Standort Fürstenfeldbruck (FFB):</strong><br />
+                Hauptstraße 2A, 82256 Fürstenfeldbruck
+              </div>
+            </div>
           </div>
 
           <div>
@@ -138,7 +148,7 @@ export default function Footer() {
 
           <div className="mt-8 text-center">
             <p className="text-white/80 text-sm flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-              <span>© {new Date().getFullYear()} GRÜNWALD GOLDHAUS. Alle Rechte vorbehalten.</span>
+              <span>© {new Date().getFullYear()} GRÜNWALD GOLDANKAUF. Alle Rechte vorbehalten.</span>
               <span className="text-white/40">|</span>
               <span className="text-white/70">Bereitgestellt von</span>
               <a

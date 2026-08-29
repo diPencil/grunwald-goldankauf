@@ -45,7 +45,7 @@ export default function Header() {
           <div className="flex justify-between items-center h-20">
             {/* Logo */}
             <a href="/#startseite" className="flex items-center h-14 md:h-16 group py-2">
-              <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDHAUS" className="w-[150px] md:w-[180px] h-full object-contain" />
+              <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDANKAUF" className="w-[150px] md:w-[180px] h-full object-contain" />
             </a>
 
             {/* Navigation Links */}
@@ -121,7 +121,7 @@ export default function Header() {
               {/* Header */}
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center h-12">
-                  <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDHAUS" className="w-[140px] h-full object-contain" />
+                  <img src="/goldhaus-logo.png" alt="GRÜNWALD GOLDANKAUF" className="w-[140px] h-full object-contain" />
                 </div>
                 <button
                   onClick={() => setIsMenuOpen(false)}

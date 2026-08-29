@@ -74,7 +74,7 @@ export default function SchmuckSection() {
               <div className="flex items-center mb-6">
                 <Gem className="w-16 h-16 text-[#D4AF37] mr-4" />
                 <div>
-                  <h2 className="text-2xl font-bold text-[#D4AF37]">GRÜNWALD GOLDHAUS</h2>
+                  <h2 className="text-2xl font-bold text-[#D4AF37]">GRÜNWALD GOLDANKAUF</h2>
                   <p className="text-sm text-gray-300">Ihr Experte für Edelmetalle</p>
                 </div>
               </div>

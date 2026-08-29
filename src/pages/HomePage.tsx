@@ -14,7 +14,7 @@ import SEOHead from '../components/SEOHead';
 export default function HomePage() {
   return (
     <>
-      <SEOHead title="GRÜNWALD GOLDHAUS – Goldankauf in Grünwald & München" />
+      <SEOHead title="GRÜNWALD GOLDANKAUF – Goldankauf in Grünwald & München" />
       <Hero />
       <GoldankaufSection />
       <LuxusuhrenSection />

@@ -52,7 +52,7 @@ export default function Hero() {
   return (
     <section
       id="startseite"
-      className="relative min-h-[92vh] lg:min-h-[95vh] flex flex-col justify-between overflow-hidden gradient-dark pt-24 pb-6"
+      className="relative min-h-[100dvh] flex flex-col justify-between overflow-hidden gradient-dark pt-24 pb-6"
     >
       {/* Cinematic ambient background glow and deep gradient layers */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
@@ -73,38 +73,40 @@ export default function Hero() {
         >
           <motion.h1
             variants={itemVariants}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight tracking-tight text-balance"
+            className="font-bold text-center mb-4 leading-tight tracking-tight text-balance flex flex-col items-center"
           >
-            Willkommen bei<br />
+            <span className="text-2xl sm:text-3xl md:text-4xl lg:text-4xl text-white font-serif font-normal mb-1 sm:mb-2 block w-full text-center">
+              Willkommen bei
+            </span>
             <motion.span 
-              className="text-gradient-gold block mt-2 relative inline-block cursor-default"
+              className="text-4xl sm:text-5xl md:text-[3.5rem] lg:text-[4rem] text-gradient-gold block relative cursor-default"
               whileHover={{ scale: 1.01 }}
               transition={{ duration: 0.3 }}
             >
-              GRÜNWALD GOLDHAUS
+              GRÜNWALD GOLDANKAUF
             </motion.span>
           </motion.h1>
 
           <motion.p
             variants={itemVariants}
-            className="text-lg sm:text-xl md:text-2xl text-gray-300/90 mb-10 max-w-2xl mx-auto leading-relaxed font-sans"
+            className="text-base sm:text-lg md:text-xl text-gray-300/90 mb-6 max-w-2xl mx-auto leading-relaxed font-sans"
           >
             Ihr vertrauenswürdiger Partner für den Ankauf von Gold, Schmuck, Diamanten und Luxusuhren.
           </motion.p>
 
           <motion.div
             variants={itemVariants}
-            className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-10 max-w-md mx-auto sm:max-w-none"
+            className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-6 max-w-md mx-auto sm:max-w-none"
           >
             <a
               href="#kontakt"
-              className="btn-primary-home w-full sm:w-auto px-8 py-3.5 sm:py-4 text-base font-semibold rounded-lg"
+              className="btn-primary-home w-full sm:w-auto px-6 py-3 sm:py-3.5 text-sm sm:text-base font-semibold rounded-lg"
             >
               Jetzt Bewertung starten
             </a>
             <a
               href="#kontakt"
-              className="btn-secondary-home w-full sm:w-auto px-8 py-3.5 sm:py-4 text-base font-semibold rounded-lg"
+              className="btn-secondary-home w-full sm:w-auto px-6 py-3 sm:py-3.5 text-sm sm:text-base font-semibold rounded-lg"
             >
               Termin vereinbaren
             </a>

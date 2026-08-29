@@ -21,6 +21,25 @@ export default function ImpressumPage() {
               82031 Grünwald<br />
               Deutschland
           </p>
+
+          <h2 className="text-xl font-bold text-[#123025] mt-6 mb-3">Weitere Betriebsstätte / Standort Fürstenfeldbruck:</h2>
+          <p className="mb-4">
+              Hauptstraße 2A<br />
+              82256 Fürstenfeldbruck<br />
+              Deutschland
+          </p>
+
+          <h2 className="text-2xl font-bold text-[#123025] mt-8 mb-4">Weitere Websites / Weitere Onlineauftritte</h2>
+          <ul className="list-disc pl-5 mb-4 space-y-2">
+            <li>
+              <strong>GRÜNWALD GOLDANKAUF – München & Grünwald</strong><br />
+              <a href="https://munchen-goldankauf.de/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://munchen-goldankauf.de/</a>
+            </li>
+            <li>
+              <strong>GOLDHAUS Ankauf & Verkauf – Fürstenfeldbruck</strong><br />
+              <a href="https://goldhaus-muenchen.de/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://goldhaus-muenchen.de/</a>
+            </li>
+          </ul>
       </div>
       
       <h2 className="text-2xl font-bold text-[#123025] mt-8 mb-4">Verantwortlich für den Inhalt</h2>

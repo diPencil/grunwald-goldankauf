@@ -107,7 +107,7 @@ export default function WhatsAppPopup() {
                 <WhatsAppBrandIcon className="w-6 h-6 text-white" />
               </div>
               <div className="flex-1 text-left">
-                <div className="font-semibold text-gray-900">GRÜNWALD GOLDHAUS</div>
+                <div className="font-semibold text-gray-900">GRÜNWALD GOLDANKAUF</div>
                 <div className="text-sm text-gray-500">Sprechen Sie jetzt mit uns</div>
               </div>
               <WhatsAppBrandIcon className="w-5 h-5 text-[var(--home-primary)]" />

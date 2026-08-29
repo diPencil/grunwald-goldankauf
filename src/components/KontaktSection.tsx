@@ -82,16 +82,29 @@ export default function KontaktSection() {
                   <div className="w-12 h-12 bg-gradient-gold rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
                     <MapPin className="w-6 h-6 text-[#D4AF37]" />
                   </div>
-                  <div>
-                    <p className="text-white font-semibold mb-1">Adresse</p>
-                    <a 
-                      href="https://www.google.com/maps/dir//Marktpl.+11,+82031+Gr%C3%BCnwald,+%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%E2%80%AD/@48.0399201,11.5921924,12z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x479ddd001137a927:0x3205b0d0e3f6c!2m2!1d11.5221527!2d48.0399414?hl=ar-MA&entry=ttu&g_ep=EgoyMDI1MDUwMy4wIKXMDSoASAFQAw%3D%3D"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-gray-400 hover:text-[#D4AF37] transition-colors"
-                    >
-                      Marktplatz 11, 82031 Grünwald, Deutschland
-                    </a>
+                  <div className="space-y-4">
+                    <div>
+                      <p className="text-white font-semibold mb-1">Standort Grünwald</p>
+                      <a 
+                        href="https://www.google.com/maps/dir//Marktpl.+11,+82031+Gr%C3%BCnwald,+%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7%E2%80%AD/@48.0399201,11.5921924,12z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x479ddd001137a927:0x3205b0d0e3f6c!2m2!1d11.5221527!2d48.0399414?hl=ar-MA&entry=ttu&g_ep=EgoyMDI1MDUwMy4wIKXMDSoASAFQAw%3D%3D"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-[#D4AF37] transition-colors block"
+                      >
+                        Marktplatz 11, 82031 Grünwald
+                      </a>
+                    </div>
+                    <div>
+                      <p className="text-white font-semibold mb-1">Standort Fürstenfeldbruck (FFB)</p>
+                      <a 
+                        href="https://www.google.com/maps/search/?api=1&query=Hauptstraße+2A,+82256+Fürstenfeldbruck"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-[#D4AF37] transition-colors block"
+                      >
+                        Hauptstraße 2A, 82256 Fürstenfeldbruck
+                      </a>
+                    </div>
                   </div>
                 </div>
 
@@ -298,7 +311,7 @@ export default function KontaktSection() {
                     <WhatsAppBrandIcon className="w-6 h-6 text-white" />
                   </div>
                   <div className="flex-1 text-left">
-                    <div className="font-semibold text-gray-900">GRÜNWALD GOLDHAUS</div>
+                    <div className="font-semibold text-gray-900">GRÜNWALD GOLDANKAUF</div>
                     <div className="text-sm text-gray-500">Sprechen Sie jetzt mit uns</div>
                   </div>
                   <WhatsAppBrandIcon className="w-5 h-5 text-green-500" />
