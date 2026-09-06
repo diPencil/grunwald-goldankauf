@@ -102,7 +102,7 @@ export default function Hero() {
               href="#kontakt"
               className="btn-primary-home w-full sm:w-auto px-6 py-3 sm:py-3.5 text-sm sm:text-base font-semibold rounded-lg"
             >
-              Jetzt Bewertung starten
+              Jetzt Gold bewerten lassen
             </a>
             <a
               href="#kontakt"
